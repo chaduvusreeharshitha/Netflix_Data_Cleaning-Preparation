@@ -1,5 +1,4 @@
 # Netflix_Data_Cleaning-Preparation
-# Netflix Data Cleaning & Preparation
 
 ## Project Overview
 This project focuses on cleaning and preparing the Netflix Movies and TV Shows dataset using Python and Pandas. The main objective is to improve data quality and organize the dataset for further analysis.
