@@ -32,7 +32,6 @@ Netflix Movies and TV Shows dataset (`Dataset.csv`).
 
 ## Project Files
 - `Task_1_Netflix_Data_Cleaning.ipynb` – Jupyter Notebook containing the data cleaning process.
-- `Dataset.csv` – Original dataset (if redistribution is permitted).
 - `Cleaned_Netflix_Dataset.csv` – Cleaned dataset generated after preprocessing.
 
 ## Conclusion
